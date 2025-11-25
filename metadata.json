@@ -1,0 +1,5 @@
+{
+  "name": "LyfeVision",
+  "description": "A visualization tool powered by Gemini 2.5 Flash Image to demonstrate the impact of vitality on biological aging.",
+  "requestFramePermissions": []
+}
